@@ -47,9 +47,9 @@ The project also explores the plastic waste management system of Indore, Madhya 
 
 ## 📄 Project Report
 
-The complete 30-page academic project report is available in this repository.
+The complete 30-page academic case study is available below.
 
-**File:** Environmental-Chemistry-Case-Study.pdf
+📥 **[View / Download Complete Project Report (PDF)](Environmental-Chemistry-Case-Study.pdf)**
 
 ## 👨‍🎓 Author
 
